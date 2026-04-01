@@ -1,6 +1,10 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+// ICI, ON GERE LE PARTAGE DE DONNÉES
+</script>
 
 <template>
+  <!-- DÉBUT DU BLOC SUR LEQUEL SE CONCENTRER -->
+
   <article class="post">
     <div class="post__picture">
       <img
@@ -20,6 +24,7 @@
       </p>
     </div>
   </article>
+  <!-- FIN DU BLOC SUR LEQUEL SE CONCENTRER -->
 </template>
 
 <style scoped>

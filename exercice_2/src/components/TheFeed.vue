@@ -1,16 +1,18 @@
 <script setup lang="ts">
-import { posts } from '../mockedData/posts'
-import { type Post } from '../types/Feed.type'
+import { posts } from "../mockedData/posts";
+import { type Post } from "../types/Feed.type";
 
-const sortedPosts: Post[] = [...posts].sort((a, b) => b.date.localeCompare(a.date))
+const sortedPosts: Post[] = [...posts].sort((a, b) => b.date.localeCompare(a.date));
 
 function formatDate(dateStr: string): string {
-  const d = new Date(dateStr)
-  return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
+  const d = new Date(dateStr);
+  return d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
 }
 </script>
 
 <template>
+  <!-- DÉBUT DU BLOC SUR LEQUEL SE CONCENTRER -->
+
   <div class="feed__wrapper">
     <div class="card__container" v-for="post in sortedPosts" :key="post.id">
       <div class="card__header">
@@ -28,6 +30,7 @@ function formatDate(dateStr: string): string {
       </div>
     </div>
   </div>
+  <!-- FIN DU BLOC SUR LEQUEL SE CONCENTRER -->
 </template>
 
 <style scoped>
